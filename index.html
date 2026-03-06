@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Character Builder - Feed the Shapes</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="stage-panel" aria-label="Character feeding stage">
+        <div class="panel-copy">
+          <p class="eyebrow">Drag and drop game</p>
+          <h1>Feed the shape monster</h1>
+          <p>
+            Drag a geometric shape from the right into the character's mouth to
+            watch it get gobbled up.
+          </p>
+        </div>
+
+        <div class="character-stage" id="character-stage">
+          <div class="speech-bubble" id="speech-bubble" aria-live="polite">
+            Feed me the Circle!
+          </div>
+          <div class="character" id="character">
+            <div class="character__ear"></div>
+            <div class="character__body"></div>
+            <div class="character__eye character__eye--left"></div>
+            <div class="character__eye character__eye--right"></div>
+            <div class="character__brow"></div>
+            <div class="character__cheek"></div>
+            <div class="mouth-hitbox" id="mouth-dropzone" aria-label="Drop shapes here"></div>
+            <div class="character__mouth" id="mouth">
+              <div class="character__tongue"></div>
+              <div class="character__teeth"></div>
+            </div>
+          </div>
+          <div class="status-pill" id="status-pill" aria-live="polite">Waiting for a snack...</div>
+        </div>
+      </section>
+
+      <aside class="palette-panel" aria-label="Shape palette">
+        <div class="panel-copy">
+          <p class="eyebrow">Snack shelf</p>
+          <h2>Shapes</h2>
+          <p>Pick one up and drop it into the mouth.</p>
+        </div>
+
+        <div class="shape-list" id="shape-list">
+          <button class="shape-item" draggable="true" data-shape="circle" data-color="#ff6b6b" data-label="Circle">
+            <span class="shape-preview shape--circle"></span>
+            <span class="shape-item__label">Circle</span>
+          </button>
+          <button class="shape-item" draggable="true" data-shape="square" data-color="#4dabf7" data-label="Square">
+            <span class="shape-preview shape--square"></span>
+            <span class="shape-item__label">Square</span>
+          </button>
+          <button class="shape-item" draggable="true" data-shape="triangle" data-color="#ffd43b" data-label="Triangle">
+            <span class="shape-preview shape--triangle"></span>
+            <span class="shape-item__label">Triangle</span>
+          </button>
+          <button class="shape-item" draggable="true" data-shape="diamond" data-color="#69db7c" data-label="Diamond">
+            <span class="shape-preview shape--diamond"></span>
+            <span class="shape-item__label">Diamond</span>
+          </button>
+          <button class="shape-item" draggable="true" data-shape="hexagon" data-color="#b197fc" data-label="Hexagon">
+            <span class="shape-preview shape--hexagon"></span>
+            <span class="shape-item__label">Hexagon</span>
+          </button>
+        </div>
+      </aside>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
